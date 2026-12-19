@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Tool output
+*.vap
+Helldivers2-commands.md
+*_framed.png
+*_framed.jpg
+overlay_*.png
+thumb-sim.png
+preview.png
+
+# G HUB backups and local settings copies
+backups/
+apply-log.txt
+settings.db
+settings.db-wal
+settings.db-shm
+settings.json
+settings.patched.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
