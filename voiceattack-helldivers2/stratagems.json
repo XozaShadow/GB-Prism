@@ -1,0 +1,1163 @@
+{
+  "profile": "Helldivers 2",
+  "omitted": [
+    {
+      "item": "SSSD Delivery",
+      "why": "Sources disagree — not guessed",
+      "codes": "Utila, N4G, CORSAIR: ↓ ↓ ↓ ↑ ↑ · HELLSTRAT: ↓ ↓ ↓ ↓ ↓ ↑ ↑"
+    },
+    {
+      "item": "Orbital Illumination Flare",
+      "why": "Wiki lists it as unavailable; codes also conflict",
+      "codes": "HELLSTRAT / CORSAIR: → → ← ← · Utila: → → → ← ← ←"
+    },
+    {
+      "item": "Call In Super Destroyer",
+      "why": "Single source, and the published code looks unreliable",
+      "codes": "HELLSTRAT only: ↑ ↑ ↓ ↓ ← → ← →"
+    },
+    {
+      "item": "Link Hellpods to Destroyer",
+      "why": "Single source, same code as Upload Data (likely an alias)",
+      "codes": "HELLSTRAT: ← → ↑ ↑ ↑"
+    },
+    {
+      "item": "Reinforcement Pods",
+      "why": "No published code found",
+      "codes": ""
+    }
+  ],
+  "stratagems": [
+    {
+      "name": "Reinforce",
+      "code": "UDRLU",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [reinforce;reinforcement;revive];reinforce;reinforcement;revive;bring them back;get them back;call a revive;reinforce me",
+      "sources": "Wiki, Shacknews",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Resupply",
+      "code": "DDUR",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [resupply;resupply drop;ammo drop;ammo resupply;supply drop];resupply;resupply drop;ammo drop;ammo resupply;supply drop;resupply please",
+      "sources": "Wiki, Shacknews",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "SOS Beacon",
+      "code": "UDRU",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [SOS beacon;S O S beacon;S O S;SOS];SOS beacon;S O S beacon;S O S;SOS;call SOS;call an SOS;beacon",
+      "sources": "Wiki, Shacknews",
+      "certainty": "ok",
+      "note": "CORSAIR lists ↑ ↓ → ←; Wiki/Shacknews/HELLSTRAT/Utila all agree on ↑ ↓ → ↑."
+    },
+    {
+      "name": "Eagle Rearm",
+      "code": "UULUR",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [eagle rearm;rearm eagle;rearm the eagle;reload eagle];eagle rearm;rearm eagle;rearm the eagle;reload eagle;rearm;rearm now",
+      "sources": "Wiki, Shacknews",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "NUX-223 Hellbomb",
+      "code": "DULDURDU",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [hellbomb;hell bomb;NUX hellbomb;NUX 223];hellbomb;hell bomb;NUX hellbomb;NUX 223;nuke;the nuke;call a nuke",
+      "sources": "Wiki, Shacknews",
+      "certainty": "ok",
+      "note": "Objective hellbomb, not the B-100 Portable Hellbomb backpack."
+    },
+    {
+      "name": "Super Earth Flag",
+      "code": "DUDU",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [super earth flag;plant the flag;raise the flag;the flag];super earth flag;plant the flag;raise the flag;the flag;plant flag;flag plant",
+      "sources": "Wiki, Shacknews",
+      "certainty": "ok",
+      "note": "Not the CQC-1 One True Flag support weapon."
+    },
+    {
+      "name": "SEAF Artillery",
+      "code": "RUUD",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [SEAF artillery;seaf artillery;S E A F artillery;artillery];SEAF artillery;seaf artillery;S E A F artillery;artillery;seaf;S E A F",
+      "sources": "Wiki, Shacknews",
+      "certainty": "ok",
+      "note": "Only available on missions with a SEAF artillery objective."
+    },
+    {
+      "name": "Seismic Probe",
+      "code": "UULRDD",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [seismic probe;the probe;probe];seismic probe;the probe;probe",
+      "sources": "HELLSTRAT, Utila, N4G, CORSAIR",
+      "certainty": "ok",
+      "note": "Not on the SenseOS/Power Up loadout tables; four secondary lists agree."
+    },
+    {
+      "name": "Upload Data",
+      "code": "LRUUU",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [upload data;upload the data;upload];upload data;upload the data;upload",
+      "sources": "HELLSTRAT, Utila, CORSAIR",
+      "certainty": "ok",
+      "note": "N4G lists ↓ ↓ ↑ ↑ ↑ instead. Used ← → ↑ ↑ ↑, which three sources share."
+    },
+    {
+      "name": "Prospecting Drill",
+      "code": "DDLRDD",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [prospecting drill];prospecting drill",
+      "sources": "HELLSTRAT, Utila",
+      "certainty": "ok",
+      "note": "Two sources; not on SenseOS/Power Up."
+    },
+    {
+      "name": "Hive Breaker Drill",
+      "code": "LUDRDD",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [hive breaker drill;hive breaker];hive breaker drill;hive breaker",
+      "sources": "HELLSTRAT, Utila",
+      "certainty": "ok",
+      "note": "Two sources; not on SenseOS/Power Up."
+    },
+    {
+      "name": "Tectonic Drill",
+      "code": "UDUDUD",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [tectonic drill];tectonic drill",
+      "sources": "Utila only",
+      "certainty": "single-source",
+      "note": "Single source — verify in-game if it fails."
+    },
+    {
+      "name": "Dark Fluid Vessel",
+      "code": "ULRDUU",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [dark fluid vessel;dark fluid];dark fluid vessel;dark fluid",
+      "sources": "Utila only",
+      "certainty": "single-source",
+      "note": "Single source — verify in-game if it fails."
+    },
+    {
+      "name": "Cargo Container",
+      "code": "UUDDRD",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [cargo container;the cargo];cargo container;the cargo",
+      "sources": "HELLSTRAT only",
+      "certainty": "single-source",
+      "note": "Single source — verify in-game if it fails."
+    },
+    {
+      "name": "Portable Comms Relay",
+      "code": "UUDDLLD",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [portable comms relay;comms relay;portable comms];portable comms relay;comms relay;portable comms",
+      "sources": "HELLSTRAT only",
+      "certainty": "single-source",
+      "note": "Single source — verify in-game if it fails."
+    },
+    {
+      "name": "Aquifer Drill",
+      "code": "LLLUDRDD",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [aquifer drill];aquifer drill",
+      "sources": "HELLSTRAT only",
+      "certainty": "single-source",
+      "note": "Single source — verify in-game if it fails."
+    },
+    {
+      "name": "Activate E-711 Extraction Drill",
+      "code": "DDLLDD",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [extraction drill;E 711 drill;E-711 extraction drill;activate extraction drill];extraction drill;E 711 drill;E-711 extraction drill;activate extraction drill",
+      "sources": "HELLSTRAT only",
+      "certainty": "single-source",
+      "note": "Single source — verify in-game if it fails."
+    },
+    {
+      "name": "Tactical Video Camera",
+      "code": "RDDULLU",
+      "category": "Mission",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [tactical video camera;video camera;tactical camera];tactical video camera;video camera;tactical camera",
+      "sources": "HELLSTRAT only",
+      "certainty": "single-source",
+      "note": "Single source — verify in-game if it fails."
+    },
+    {
+      "name": "Orbital Precision Strike",
+      "code": "RRU",
+      "category": "Orbital",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [orbital precision strike;precision strike;orbital precision];orbital precision strike;precision strike;orbital precision",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Orbital Airburst Strike",
+      "code": "RRR",
+      "category": "Orbital",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [orbital airburst strike;orbital airburst;airburst strike;airburst];orbital airburst strike;orbital airburst;airburst strike;airburst",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Orbital Gatling Barrage",
+      "code": "RDLUU",
+      "category": "Orbital",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [orbital gatling barrage;gatling barrage;orbital gatling];orbital gatling barrage;gatling barrage;orbital gatling",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Orbital Gas Strike",
+      "code": "RRDR",
+      "category": "Orbital",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [orbital gas strike;orbital gas];orbital gas strike;orbital gas",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Not Eagle Gas, gas mines, or the gas mortar."
+    },
+    {
+      "name": "Orbital EMS Strike",
+      "code": "RRLD",
+      "category": "Orbital",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [orbital EMS strike;orbital E M S;EMS strike;E M S strike;orbital stun];orbital EMS strike;orbital E M S;EMS strike;E M S strike;orbital stun",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Orbital Smoke Strike",
+      "code": "RRDU",
+      "category": "Orbital",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [orbital smoke strike;orbital smoke];orbital smoke strike;orbital smoke",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Not Eagle Smoke Strike."
+    },
+    {
+      "name": "Orbital 120mm HE Barrage",
+      "code": "RRDLRD",
+      "category": "Orbital",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [orbital 120;orbital one twenty;one twenty barrage;120 barrage;120 millimeter;one twenty millimeter barrage;orbital 120 barrage];orbital 120;orbital one twenty;one twenty barrage;120 barrage;120 millimeter;one twenty millimeter barrage;orbital 120 barrage",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Orbital Napalm Barrage",
+      "code": "RRDLRU",
+      "category": "Orbital",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [orbital napalm barrage;napalm barrage;orbital napalm];orbital napalm barrage;napalm barrage;orbital napalm",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Barrage from the Super Destroyer, not Eagle Napalm."
+    },
+    {
+      "name": "Orbital Walking Barrage",
+      "code": "RDRDRD",
+      "category": "Orbital",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [orbital walking barrage;walking barrage];orbital walking barrage;walking barrage",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Orbital 380mm HE Barrage",
+      "code": "RDUULDD",
+      "category": "Orbital",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [orbital 380;orbital three eighty;three eighty barrage;380 barrage;380 millimeter;three eighty millimeter barrage;orbital 380 barrage];orbital 380;orbital three eighty;three eighty barrage;380 barrage;380 millimeter;three eighty millimeter barrage;orbital 380 barrage",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Orbital Laser",
+      "code": "RDURD",
+      "category": "Orbital",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [orbital laser;the laser;laser strike;orbital laser strike];orbital laser;the laser;laser strike;orbital laser strike",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Not the laser cannon, laser sentry, or LAS-44 Nova."
+    },
+    {
+      "name": "Orbital Railcannon Strike",
+      "code": "RUDDR",
+      "category": "Orbital",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [orbital railcannon;railcannon;rail cannon;railcannon strike;orbital rail cannon];orbital railcannon;railcannon;rail cannon;railcannon strike;orbital rail cannon",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Not the RS-422 Railgun."
+    },
+    {
+      "name": "Eagle Strafing Run",
+      "code": "URR",
+      "category": "Eagle",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [eagle strafing run;strafing run;strafe;eagle strafe];eagle strafing run;strafing run;strafe;eagle strafe",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Eagle Airstrike",
+      "code": "URDR",
+      "category": "Eagle",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [eagle airstrike;airstrike;air strike;eagle air strike];eagle airstrike;airstrike;air strike;eagle air strike",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "The standard Eagle Airstrike, not napalm/gas/cluster."
+    },
+    {
+      "name": "Eagle Cluster Bomb",
+      "code": "URDDR",
+      "category": "Eagle",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [eagle cluster bomb;cluster bomb;cluster;eagle cluster];eagle cluster bomb;cluster bomb;cluster;eagle cluster",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Eagle Napalm Airstrike",
+      "code": "URDU",
+      "category": "Eagle",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [eagle napalm airstrike;eagle napalm;napalm airstrike;napalm air strike;napalm];eagle napalm airstrike;eagle napalm;napalm airstrike;napalm air strike;napalm",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Eagle strike; orbital is 'napalm barrage'."
+    },
+    {
+      "name": "Eagle Smoke Strike",
+      "code": "URUD",
+      "category": "Eagle",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [eagle smoke strike;eagle smoke];eagle smoke strike;eagle smoke",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Eagle 110mm Rocket Pods",
+      "code": "URUL",
+      "category": "Eagle",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [eagle rocket pods;rocket pods;110 rocket pods;one ten rocket pods;eagle one ten;eagle 110;110s];eagle rocket pods;rocket pods;110 rocket pods;one ten rocket pods;eagle one ten;eagle 110;110s",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Eagle 500kg Bomb",
+      "code": "URDDD",
+      "category": "Eagle",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [eagle 500;eagle 500 kilo;eagle five hundred;500 kilo;500 kg;five hundred kilo;five hundred kilogram;500 kilogram bomb;big bomb;the 500;500 pounder];eagle 500;eagle 500 kilo;eagle five hundred;500 kilo;500 kg;five hundred kilo;five hundred kilogram;500 kilogram bomb;big bomb;the 500;500 pounder",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "Eagle Gas Airstrike",
+      "code": "URLR",
+      "category": "Eagle",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [eagle gas airstrike;eagle gas;gas airstrike;gas air strike];eagle gas airstrike;eagle gas;gas airstrike;gas air strike",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "MG-43 Machine Gun",
+      "code": "DLDUR",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [machine gun;M G;MG 43;M G 43;the machine gun];machine gun;M G;MG 43;M G 43;the machine gun",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Not the machine-gun sentry or heavy MG."
+    },
+    {
+      "name": "M-105 Stalwart",
+      "code": "DLDUUL",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [stalwart;M 105;the stalwart];stalwart;M 105;the stalwart",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "MG-206 Heavy Machine Gun",
+      "code": "DLUDD",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [heavy machine gun;heavy M G;HMG;H M G;MG 206];heavy machine gun;heavy M G;HMG;H M G;MG 206",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "The support weapon, not the HMG emplacement."
+    },
+    {
+      "name": "M-1000 Maxigun",
+      "code": "DLRDUU",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [maxigun;maxi gun;M 1000;the maxigun];maxigun;maxi gun;M 1000;the maxigun",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "MGX-42 Bullet Storm",
+      "code": "DLDRUL",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [bullet storm;bulletstorm;MGX 42];bullet storm;bulletstorm;MGX 42",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "APW-1 Anti-Materiel Rifle",
+      "code": "DLRUD",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [anti materiel rifle;anti material rifle;AMR;A M R;anti materiel];anti materiel rifle;anti material rifle;AMR;A M R;anti materiel",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "AMW-20 APEX",
+      "code": "DLLUDL",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [apex;A M W 20;A M W twenty;the apex];apex;A M W 20;A M W twenty;the apex",
+      "sources": "Wiki only",
+      "certainty": "wiki-only",
+      "note": "Scope of Authority Warbond (20 Oct 2026). Power Up's list predates it."
+    },
+    {
+      "name": "LAS-44 Nova",
+      "code": "DLRDD",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [nova;LAS 44;LAS-44;the nova];nova;LAS 44;LAS-44;the nova",
+      "sources": "Wiki only",
+      "certainty": "wiki-only",
+      "note": "Scope of Authority Warbond (20 Oct 2026). Power Up's list predates it."
+    },
+    {
+      "name": "LAS-98 Laser Cannon",
+      "code": "DLDUL",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [laser cannon;LAS 98];laser cannon;LAS 98",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "LAS-99 Quasar Cannon",
+      "code": "DDULR",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [quasar cannon;quasar;LAS 99];quasar cannon;quasar;LAS 99",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "RS-422 Railgun",
+      "code": "DRDULR",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [railgun;rail gun;RS 422];railgun;rail gun;RS 422",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Not the orbital railcannon."
+    },
+    {
+      "name": "ARC-3 Arc Thrower",
+      "code": "DRDULL",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [arc thrower;arc gun;the arc];arc thrower;arc gun;the arc",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "FLAM-40 Flamethrower",
+      "code": "DLUDU",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [flamethrower;flame thrower;the flamethrower];flamethrower;flame thrower;the flamethrower",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Not the flame sentry, cremator, or Hot Dog."
+    },
+    {
+      "name": "B/FLAM-80 Cremator",
+      "code": "DDRDUU",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [cremator;the cremator];cremator;the cremator",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "TX-41 Sterilizer",
+      "code": "DLUDL",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [sterilizer;the sterilizer];sterilizer;the sterilizer",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "GL-21 Grenade Launcher",
+      "code": "DLULD",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [grenade launcher;the grenade launcher];grenade launcher;the grenade launcher",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Not the belt-fed GL-28 or the grenade utility key."
+    },
+    {
+      "name": "GL-28 Belt-Fed Grenade Launcher",
+      "code": "DLULUU",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [belt fed grenade launcher;belt-fed grenade launcher;GL 28;belt fed GL];belt fed grenade launcher;belt-fed grenade launcher;GL 28;belt fed GL",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "GL-52 De-Escalator",
+      "code": "DRULR",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [de-escalator;deescalator;de escalator;GL 52];de-escalator;deescalator;de escalator;GL 52",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Code starts with ↓ after Arrowhead's 2 Sep 2025 change."
+    },
+    {
+      "name": "AC-8 Autocannon",
+      "code": "DLDUUR",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [autocannon;auto cannon;the autocannon];autocannon;auto cannon;the autocannon",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Not the autocannon sentry."
+    },
+    {
+      "name": "GR-8 Recoilless Rifle",
+      "code": "DLRRL",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [recoilless rifle;recoilless;R R;the recoilless];recoilless rifle;recoilless;R R;the recoilless",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "EAT-17 Expendable Anti-Tank",
+      "code": "DDLUR",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [expendable anti tank;expendable A T;EAT;eat;E A T;expendable antitank];expendable anti tank;expendable A T;EAT;eat;E A T;expendable antitank",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "EAT-411 Leveller",
+      "code": "DDLUD",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [leveller;leveler;EAT 411;the leveller];leveller;leveler;EAT 411;the leveller",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "EAT-700 Expendable Napalm",
+      "code": "DDLUL",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [expendable napalm;EAT 700;eat napalm];expendable napalm;EAT 700;eat napalm",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "MLS-4X Commando",
+      "code": "DLUDR",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [commando;the commando;MLS 4 X];commando;the commando;MLS 4 X",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "RL-77 Airburst Rocket Launcher",
+      "code": "DUULR",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [airburst rocket launcher;airburst rocket;RL 77];airburst rocket launcher;airburst rocket;RL 77",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Not orbital airburst."
+    },
+    {
+      "name": "FAF-14 Spear",
+      "code": "DDUDD",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [spear;the spear;FAF 14;spear launcher];spear;the spear;FAF 14;spear launcher",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Not the S-11 Speargun."
+    },
+    {
+      "name": "S-11 Speargun",
+      "code": "DRDLUR",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [speargun;spear gun;S 11];speargun;spear gun;S 11",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "StA-X3 W.A.S.P. Launcher",
+      "code": "DDUDR",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [wasp launcher;wasp;W A S P;the wasp];wasp launcher;wasp;W A S P;the wasp",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "PLAS-45 Epoch",
+      "code": "DLULR",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [epoch;the epoch;PLAS 45];epoch;the epoch;PLAS 45",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "40-K Meltagun",
+      "code": "DLULLD",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [meltagun;melta gun;melta;40 K;forty K];meltagun;melta gun;melta;40 K;forty K",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "MS-11 Solo Silo",
+      "code": "DURDD",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [solo silo;the silo;silo;MS 11];solo silo;the silo;silo;MS 11",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Support weapon on the wiki / Power Up lists (SenseOS filed it with emplacements)."
+    },
+    {
+      "name": "B/MD C4 Pack",
+      "code": "DRUURU",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [C 4 pack;C4 pack;C 4;C4;the C 4];C 4 pack;C4 pack;C 4;C4;the C 4",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Support weapon on the wiki / Power Up lists (SenseOS filed it with backpacks)."
+    },
+    {
+      "name": "CQC-1 One True Flag",
+      "code": "DLRRU",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [one true flag;true flag;CQC 1];one true flag;true flag;CQC 1",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Utila omits the last ↑; Wiki and Power Up agree on ↓ ← → → ↑. Not the Super Earth Flag."
+    },
+    {
+      "name": "CQC-9 Defoliation Tool",
+      "code": "DLRRD",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [defoliation tool;defoliation;the chainsaw;chainsaw];defoliation tool;defoliation;the chainsaw;chainsaw",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "CQC-20 Breaching Hammer",
+      "code": "DLRLU",
+      "category": "Support Weapons",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [breaching hammer;the hammer;hammer];breaching hammer;the hammer;hammer",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "B-1 Supply Pack",
+      "code": "DLDUUD",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [supply pack;the supply pack;ammo pack;backpack resupply];supply pack;the supply pack;ammo pack;backpack resupply",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "The backpack, not the Resupply stratagem."
+    },
+    {
+      "name": "LIFT-850 Jump Pack",
+      "code": "DUUDU",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [jump pack;the jump pack];jump pack;the jump pack",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "LIFT-860 Hover Pack",
+      "code": "DUUDLR",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [hover pack;the hover pack];hover pack;the hover pack",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "LIFT-182 Warp Pack",
+      "code": "DLRDLR",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [warp pack;the warp pack];warp pack;the warp pack",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "SH-20 Ballistic Shield Backpack",
+      "code": "DLDDUL",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [ballistic shield;ballistic shield backpack;ballistic];ballistic shield;ballistic shield backpack;ballistic",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "SH-32 Shield Generator Pack",
+      "code": "DULRLR",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [shield generator pack;shield pack;personal shield];shield generator pack;shield pack;personal shield",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "The backpack, not the FX-12 Shield Generator Relay."
+    },
+    {
+      "name": "SH-51 Directional Shield",
+      "code": "DULRUU",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [directional shield;the directional shield];directional shield;the directional shield",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "B-100 Portable Hellbomb",
+      "code": "DRUUU",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [portable hellbomb;portable hell bomb;backpack hellbomb;B 100];portable hellbomb;portable hell bomb;backpack hellbomb;B 100",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "The backpack; the objective bomb is just 'hellbomb'."
+    },
+    {
+      "name": "AX/AR-23 Guard Dog",
+      "code": "DULURD",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [guard dog;the guard dog;dog;AR 23 guard dog];guard dog;the guard dog;dog;AR 23 guard dog",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "The ballistic Guard Dog, not Rover / Hot Dog / Dog Breath / K-9."
+    },
+    {
+      "name": "AX/LAS-5 Guard Dog Rover",
+      "code": "DULURR",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [guard dog rover;rover;the rover;laser dog];guard dog rover;rover;the rover;laser dog",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "AX/FLAM-75 Guard Dog Hot Dog",
+      "code": "DULULL",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [hot dog;the hot dog;guard dog hot dog;flame dog];hot dog;the hot dog;guard dog hot dog;flame dog",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "AX/TX-13 Guard Dog Dog Breath",
+      "code": "DULURU",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [dog breath;the dog breath;guard dog dog breath;gas dog];dog breath;the dog breath;guard dog dog breath;gas dog",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "AX/ARC-3 Guard Dog K-9",
+      "code": "DULURL",
+      "category": "Backpacks",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [K 9;K9;kay nine;guard dog K 9;arc dog];K 9;K9;kay nine;guard dog K 9;arc dog",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "A/MG-43 Machine Gun Sentry",
+      "code": "DURRU",
+      "category": "Sentries",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [machine gun sentry;M G sentry;MG sentry];machine gun sentry;M G sentry;MG sentry",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "A/G-16 Gatling Sentry",
+      "code": "DURL",
+      "category": "Sentries",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [gatling sentry;the gatling sentry];gatling sentry;the gatling sentry",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "A/AC-8 Autocannon Sentry",
+      "code": "DURULU",
+      "category": "Sentries",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [autocannon sentry;auto cannon sentry];autocannon sentry;auto cannon sentry",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "A/MLS-4X Rocket Sentry",
+      "code": "DURRL",
+      "category": "Sentries",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [rocket sentry;the rocket sentry];rocket sentry;the rocket sentry",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "A/M-12 Mortar Sentry",
+      "code": "DURRD",
+      "category": "Sentries",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [mortar sentry;the mortar;mortar];mortar sentry;the mortar;mortar",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "The standard mortar, not EMS or gas mortar."
+    },
+    {
+      "name": "A/M-23 EMS Mortar Sentry",
+      "code": "DURDR",
+      "category": "Sentries",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [EMS mortar;E M S mortar;EMS mortar sentry;stun mortar];EMS mortar;E M S mortar;EMS mortar sentry;stun mortar",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "A/GM-17 Gas Mortar Sentry",
+      "code": "DURDL",
+      "category": "Sentries",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [gas mortar;gas mortar sentry];gas mortar;gas mortar sentry",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "A/FLAM-40 Flame Sentry",
+      "code": "DURDUU",
+      "category": "Sentries",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [flame sentry;flamethrower sentry];flame sentry;flamethrower sentry",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "A/LAS-98 Laser Sentry",
+      "code": "DURDUR",
+      "category": "Sentries",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [laser sentry;the laser sentry];laser sentry;the laser sentry",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "A/ARC-3 Tesla Tower",
+      "code": "DURULR",
+      "category": "Sentries",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [tesla tower;the tesla;tesla];tesla tower;the tesla;tesla",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "E/MG-101 HMG Emplacement",
+      "code": "DULRRL",
+      "category": "Emplacements",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [HMG emplacement;H M G emplacement;heavy emplacement;HMG turret];HMG emplacement;H M G emplacement;heavy emplacement;HMG turret",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "E/AT-12 Anti-Tank Emplacement",
+      "code": "DULRRR",
+      "category": "Emplacements",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [anti tank emplacement;A T emplacement;anti tank turret];anti tank emplacement;A T emplacement;anti tank turret",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "E/GL-21 Grenadier Battlement",
+      "code": "DRDLR",
+      "category": "Emplacements",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [grenadier battlement;grenadier emplacement;grenadier;battlement];grenadier battlement;grenadier emplacement;grenadier;battlement",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Wiki/SenseOS name is Grenadier Battlement; Power Up says Emplacement. Same code."
+    },
+    {
+      "name": "FX-12 Shield Generator Relay",
+      "code": "DDLRLR",
+      "category": "Emplacements",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [shield generator relay;shield relay;bubble shield;the bubble];shield generator relay;shield relay;bubble shield;the bubble",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "The placed bubble, not the SH-32 backpack."
+    },
+    {
+      "name": "MD-6 Anti-Personnel Minefield",
+      "code": "DLUR",
+      "category": "Mines",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [anti personnel mines;A P mines;AP mines;minefield;mines];anti personnel mines;A P mines;AP mines;minefield;mines",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "The standard AP minefield."
+    },
+    {
+      "name": "MD-I4 Incendiary Mines",
+      "code": "DLLD",
+      "category": "Mines",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [incendiary mines;fire mines;napalm mines];incendiary mines;fire mines;napalm mines",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "MD-17 Anti-Tank Mines",
+      "code": "DLUU",
+      "category": "Mines",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [anti tank mines;A T mines;AT mines];anti tank mines;A T mines;AT mines",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "MD-8 Gas Mines",
+      "code": "DLLR",
+      "category": "Mines",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [gas mines;the gas mines];gas mines;the gas mines",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "EXO-45 Patriot Exosuit",
+      "code": "LDRULDD",
+      "category": "Vehicles",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [patriot exosuit;patriot;the patriot;patriot exo];patriot exosuit;patriot;the patriot;patriot exo",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "EXO-49 Emancipator Exosuit",
+      "code": "LDRULDU",
+      "category": "Vehicles",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [emancipator exosuit;emancipator;the emancipator;emancipator exo];emancipator exosuit;emancipator;the emancipator;emancipator exo",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "EXO-51 Lumberer Exosuit",
+      "code": "LDRURLU",
+      "category": "Vehicles",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [lumberer exosuit;lumberer;the lumberer;lumberer exo];lumberer exosuit;lumberer;the lumberer;lumberer exo",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "EXO-55 Breakthrough Exosuit",
+      "code": "LDRLRDU",
+      "category": "Vehicles",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [breakthrough exosuit;breakthrough;the breakthrough;breakthrough exo];breakthrough exosuit;breakthrough;the breakthrough;breakthrough exo",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "M-102 Fast Recon Vehicle",
+      "code": "LDRDRDU",
+      "category": "Vehicles",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [gunner F R V;gunner FRV;fast recon vehicle;F R V;FRV;the F R V];gunner F R V;gunner FRV;fast recon vehicle;F R V;FRV;the F R V",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": "Power Up calls it the M-102 Gunner FRV; SenseOS says Fast Recon Vehicle. Same code."
+    },
+    {
+      "name": "M-103 Supply FRV",
+      "code": "LDLLDUR",
+      "category": "Vehicles",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [supply F R V;supply FRV;supply truck];supply F R V;supply FRV;supply truck",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "M-104 Incinerator FRV",
+      "code": "LDRLDUU",
+      "category": "Vehicles",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [incinerator F R V;incinerator FRV;incinerator];incinerator F R V;incinerator FRV;incinerator",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "TD-110 Maelstrom",
+      "code": "LDRDLDULR",
+      "category": "Vehicles",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [maelstrom;the maelstrom;TD 110];maelstrom;the maelstrom;TD 110",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    },
+    {
+      "name": "TD-220 Bastion MK XVI",
+      "code": "LDRDLDUDU",
+      "category": "Vehicles",
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [bastion;the bastion;bastion tank;TD 220];bastion;the bastion;bastion tank;TD 220",
+      "sources": "Wiki, Power Up",
+      "certainty": "ok",
+      "note": ""
+    }
+  ],
+  "utility": [
+    {
+      "name": "Open map",
+      "key": "TAB",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [map;open map;close map];map;open map;close map;toggle map",
+      "how": "Tab",
+      "sources": "keymap.io (2026), Pro Game Guides"
+    },
+    {
+      "name": "Ping / mark",
+      "key": "Q",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [ping;mark;mark target;ping it];ping;mark;mark target;ping it;tag it",
+      "how": "Q",
+      "sources": "keymap.io (2026), Pro Game Guides — short press. Hold Q is the comms wheel."
+    },
+    {
+      "name": "Comms wheel",
+      "key": "Q",
+      "hold": 0.45,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [comms wheel;communication wheel;comms menu];comms wheel;communication wheel;comms menu;open comms",
+      "how": "Q (hold)",
+      "sources": "keymap.io (2026), Pro Game Guides"
+    },
+    {
+      "name": "Reload",
+      "key": "R",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [reload];reload;reload weapon",
+      "how": "R",
+      "sources": "keymap.io (2026), Pro Game Guides — a short tap. Hold R is the weapon-functions menu, not used here."
+    },
+    {
+      "name": "Stim / heal",
+      "key": "V",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [stim;stim me;heal;heal me;use stim];stim;stim me;heal;heal me;use stim;quick stim",
+      "how": "V",
+      "sources": "keymap.io (2026), Pro Game Guides"
+    },
+    {
+      "name": "Grenade",
+      "key": "G",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [grenade;throw grenade];grenade;throw grenade;chuck a grenade",
+      "how": "G",
+      "sources": "keymap.io (2026), Pro Game Guides — throws a grenade, not a stratagem."
+    },
+    {
+      "name": "Crouch",
+      "key": "C",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [crouch;toggle crouch];crouch;toggle crouch",
+      "how": "C",
+      "sources": "keymap.io (2026), Pro Game Guides"
+    },
+    {
+      "name": "Melee",
+      "key": "F",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [melee;punch;bash];melee;punch;bash",
+      "how": "F",
+      "sources": "keymap.io (2026), Pro Game Guides"
+    },
+    {
+      "name": "Interact",
+      "key": "E",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [interact;use;pick up;open];interact;use;pick up;open",
+      "how": "E",
+      "sources": "keymap.io (2026), Pro Game Guides"
+    },
+    {
+      "name": "Emote",
+      "key": "B",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [emote;salute;do an emote];emote;salute;do an emote",
+      "how": "B",
+      "sources": "keymap.io (2026), Pro Game Guides"
+    },
+    {
+      "name": "Primary weapon",
+      "key": "1",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [primary;primary weapon;switch to primary];primary;primary weapon;switch to primary",
+      "how": "1",
+      "sources": "keymap.io (2026), Pro Game Guides"
+    },
+    {
+      "name": "Secondary weapon",
+      "key": "2",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [secondary;secondary weapon;pistol;switch to secondary];secondary;secondary weapon;pistol;switch to secondary",
+      "how": "2",
+      "sources": "keymap.io (2026), Pro Game Guides"
+    },
+    {
+      "name": "Support weapon",
+      "key": "3",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [support weapon;switch to support;equip support];support weapon;switch to support;equip support",
+      "how": "3",
+      "sources": "keymap.io (2026), Pro Game Guides — switches to the carried support weapon, does not call one in."
+    },
+    {
+      "name": "Use backpack function",
+      "key": "5",
+      "hold": 0.08,
+      "phrases": "[call in;call;drop;deploy;throw;] [the;a;an;] [use backpack;backpack function;use supply pack;feed myself];use backpack;backpack function;use supply pack;feed myself",
+      "how": "5",
+      "sources": "Pro Game Guides and Switchblade (2026) list Use Backpack Function on 5. keymap.io's default table omitted this bind."
+    }
+  ]
+}

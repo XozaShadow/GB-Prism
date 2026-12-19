@@ -1,0 +1,1155 @@
+{
+  "source": "Official Helldivers 2 stratagem names and arrow codes used by the G HUB macro tools.",
+  "categories": {
+    "Mission": [
+      {
+        "name": "Reinforce",
+        "code": "UDRLU",
+        "category": "Mission"
+      },
+      {
+        "name": "Resupply",
+        "code": "DDUR",
+        "category": "Mission"
+      },
+      {
+        "name": "SOS Beacon",
+        "code": "UDRU",
+        "category": "Mission"
+      },
+      {
+        "name": "Eagle Rearm",
+        "code": "UULUR",
+        "category": "Mission"
+      },
+      {
+        "name": "NUX-223 Hellbomb",
+        "code": "DULDURDU",
+        "category": "Mission"
+      },
+      {
+        "name": "Super Earth Flag",
+        "code": "DUDU",
+        "category": "Mission"
+      },
+      {
+        "name": "SEAF Artillery",
+        "code": "RUUD",
+        "category": "Mission"
+      },
+      {
+        "name": "Seismic Probe",
+        "code": "UULRDD",
+        "category": "Mission"
+      },
+      {
+        "name": "Upload Data",
+        "code": "LRUUU",
+        "category": "Mission"
+      },
+      {
+        "name": "Prospecting Drill",
+        "code": "DDLRDD",
+        "category": "Mission"
+      },
+      {
+        "name": "Hive Breaker Drill",
+        "code": "LUDRDD",
+        "category": "Mission"
+      },
+      {
+        "name": "Tectonic Drill",
+        "code": "UDUDUD",
+        "category": "Mission"
+      },
+      {
+        "name": "Dark Fluid Vessel",
+        "code": "ULRDUU",
+        "category": "Mission"
+      },
+      {
+        "name": "Cargo Container",
+        "code": "UUDDRD",
+        "category": "Mission"
+      },
+      {
+        "name": "Portable Comms Relay",
+        "code": "UUDDLLD",
+        "category": "Mission"
+      },
+      {
+        "name": "Aquifer Drill",
+        "code": "LLLUDRDD",
+        "category": "Mission"
+      },
+      {
+        "name": "Activate E-711 Extraction Drill",
+        "code": "DDLLDD",
+        "category": "Mission"
+      },
+      {
+        "name": "Tactical Video Camera",
+        "code": "RDDULLU",
+        "category": "Mission"
+      }
+    ],
+    "Orbital": [
+      {
+        "name": "Orbital Precision Strike",
+        "code": "RRU",
+        "category": "Orbital"
+      },
+      {
+        "name": "Orbital Airburst Strike",
+        "code": "RRR",
+        "category": "Orbital"
+      },
+      {
+        "name": "Orbital Gatling Barrage",
+        "code": "RDLUU",
+        "category": "Orbital"
+      },
+      {
+        "name": "Orbital Gas Strike",
+        "code": "RRDR",
+        "category": "Orbital"
+      },
+      {
+        "name": "Orbital EMS Strike",
+        "code": "RRLD",
+        "category": "Orbital"
+      },
+      {
+        "name": "Orbital Smoke Strike",
+        "code": "RRDU",
+        "category": "Orbital"
+      },
+      {
+        "name": "Orbital 120mm HE Barrage",
+        "code": "RRDLRD",
+        "category": "Orbital"
+      },
+      {
+        "name": "Orbital Napalm Barrage",
+        "code": "RRDLRU",
+        "category": "Orbital"
+      },
+      {
+        "name": "Orbital Walking Barrage",
+        "code": "RDRDRD",
+        "category": "Orbital"
+      },
+      {
+        "name": "Orbital 380mm HE Barrage",
+        "code": "RDUULDD",
+        "category": "Orbital"
+      },
+      {
+        "name": "Orbital Laser",
+        "code": "RDURD",
+        "category": "Orbital"
+      },
+      {
+        "name": "Orbital Railcannon Strike",
+        "code": "RUDDR",
+        "category": "Orbital"
+      }
+    ],
+    "Eagle": [
+      {
+        "name": "Eagle Strafing Run",
+        "code": "URR",
+        "category": "Eagle"
+      },
+      {
+        "name": "Eagle Airstrike",
+        "code": "URDR",
+        "category": "Eagle"
+      },
+      {
+        "name": "Eagle Cluster Bomb",
+        "code": "URDDR",
+        "category": "Eagle"
+      },
+      {
+        "name": "Eagle Napalm Airstrike",
+        "code": "URDU",
+        "category": "Eagle"
+      },
+      {
+        "name": "Eagle Smoke Strike",
+        "code": "URUD",
+        "category": "Eagle"
+      },
+      {
+        "name": "Eagle 110mm Rocket Pods",
+        "code": "URUL",
+        "category": "Eagle"
+      },
+      {
+        "name": "Eagle 500kg Bomb",
+        "code": "URDDD",
+        "category": "Eagle"
+      },
+      {
+        "name": "Eagle Gas Airstrike",
+        "code": "URLR",
+        "category": "Eagle"
+      }
+    ],
+    "Support Weapons": [
+      {
+        "name": "MG-43 Machine Gun",
+        "code": "DLDUR",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "M-105 Stalwart",
+        "code": "DLDUUL",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "MG-206 Heavy Machine Gun",
+        "code": "DLUDD",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "M-1000 Maxigun",
+        "code": "DLRDUU",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "MGX-42 Bullet Storm",
+        "code": "DLDRUL",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "APW-1 Anti-Materiel Rifle",
+        "code": "DLRUD",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "AMW-20 APEX",
+        "code": "DLLUDL",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "LAS-44 Nova",
+        "code": "DLRDD",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "LAS-98 Laser Cannon",
+        "code": "DLDUL",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "LAS-99 Quasar Cannon",
+        "code": "DDULR",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "RS-422 Railgun",
+        "code": "DRDULR",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "ARC-3 Arc Thrower",
+        "code": "DRDULL",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "FLAM-40 Flamethrower",
+        "code": "DLUDU",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "B/FLAM-80 Cremator",
+        "code": "DDRDUU",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "TX-41 Sterilizer",
+        "code": "DLUDL",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "GL-21 Grenade Launcher",
+        "code": "DLULD",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "GL-28 Belt-Fed Grenade Launcher",
+        "code": "DLULUU",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "GL-52 De-Escalator",
+        "code": "DRULR",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "AC-8 Autocannon",
+        "code": "DLDUUR",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "GR-8 Recoilless Rifle",
+        "code": "DLRRL",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "EAT-17 Expendable Anti-Tank",
+        "code": "DDLUR",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "EAT-411 Leveller",
+        "code": "DDLUD",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "EAT-700 Expendable Napalm",
+        "code": "DDLUL",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "MLS-4X Commando",
+        "code": "DLUDR",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "RL-77 Airburst Rocket Launcher",
+        "code": "DUULR",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "FAF-14 Spear",
+        "code": "DDUDD",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "S-11 Speargun",
+        "code": "DRDLUR",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "StA-X3 W.A.S.P. Launcher",
+        "code": "DDUDR",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "PLAS-45 Epoch",
+        "code": "DLULR",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "40-K Meltagun",
+        "code": "DLULLD",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "MS-11 Solo Silo",
+        "code": "DURDD",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "B/MD C4 Pack",
+        "code": "DRUURU",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "CQC-1 One True Flag",
+        "code": "DLRRU",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "CQC-9 Defoliation Tool",
+        "code": "DLRRD",
+        "category": "Support Weapons"
+      },
+      {
+        "name": "CQC-20 Breaching Hammer",
+        "code": "DLRLU",
+        "category": "Support Weapons"
+      }
+    ],
+    "Backpacks": [
+      {
+        "name": "B-1 Supply Pack",
+        "code": "DLDUUD",
+        "category": "Backpacks"
+      },
+      {
+        "name": "LIFT-850 Jump Pack",
+        "code": "DUUDU",
+        "category": "Backpacks"
+      },
+      {
+        "name": "LIFT-860 Hover Pack",
+        "code": "DUUDLR",
+        "category": "Backpacks"
+      },
+      {
+        "name": "LIFT-182 Warp Pack",
+        "code": "DLRDLR",
+        "category": "Backpacks"
+      },
+      {
+        "name": "SH-20 Ballistic Shield Backpack",
+        "code": "DLDDUL",
+        "category": "Backpacks"
+      },
+      {
+        "name": "SH-32 Shield Generator Pack",
+        "code": "DULRLR",
+        "category": "Backpacks"
+      },
+      {
+        "name": "SH-51 Directional Shield",
+        "code": "DULRUU",
+        "category": "Backpacks"
+      },
+      {
+        "name": "B-100 Portable Hellbomb",
+        "code": "DRUUU",
+        "category": "Backpacks"
+      },
+      {
+        "name": "AX/AR-23 Guard Dog",
+        "code": "DULURD",
+        "category": "Backpacks"
+      },
+      {
+        "name": "AX/LAS-5 Guard Dog Rover",
+        "code": "DULURR",
+        "category": "Backpacks"
+      },
+      {
+        "name": "AX/FLAM-75 Guard Dog Hot Dog",
+        "code": "DULULL",
+        "category": "Backpacks"
+      },
+      {
+        "name": "AX/TX-13 Guard Dog Dog Breath",
+        "code": "DULURU",
+        "category": "Backpacks"
+      },
+      {
+        "name": "AX/ARC-3 Guard Dog K-9",
+        "code": "DULURL",
+        "category": "Backpacks"
+      }
+    ],
+    "Sentries": [
+      {
+        "name": "A/MG-43 Machine Gun Sentry",
+        "code": "DURRU",
+        "category": "Sentries"
+      },
+      {
+        "name": "A/G-16 Gatling Sentry",
+        "code": "DURL",
+        "category": "Sentries"
+      },
+      {
+        "name": "A/AC-8 Autocannon Sentry",
+        "code": "DURULU",
+        "category": "Sentries"
+      },
+      {
+        "name": "A/MLS-4X Rocket Sentry",
+        "code": "DURRL",
+        "category": "Sentries"
+      },
+      {
+        "name": "A/M-12 Mortar Sentry",
+        "code": "DURRD",
+        "category": "Sentries"
+      },
+      {
+        "name": "A/M-23 EMS Mortar Sentry",
+        "code": "DURDR",
+        "category": "Sentries"
+      },
+      {
+        "name": "A/GM-17 Gas Mortar Sentry",
+        "code": "DURDL",
+        "category": "Sentries"
+      },
+      {
+        "name": "A/FLAM-40 Flame Sentry",
+        "code": "DURDUU",
+        "category": "Sentries"
+      },
+      {
+        "name": "A/LAS-98 Laser Sentry",
+        "code": "DURDUR",
+        "category": "Sentries"
+      },
+      {
+        "name": "A/ARC-3 Tesla Tower",
+        "code": "DURULR",
+        "category": "Sentries"
+      }
+    ],
+    "Emplacements": [
+      {
+        "name": "E/MG-101 HMG Emplacement",
+        "code": "DULRRL",
+        "category": "Emplacements"
+      },
+      {
+        "name": "E/AT-12 Anti-Tank Emplacement",
+        "code": "DULRRR",
+        "category": "Emplacements"
+      },
+      {
+        "name": "E/GL-21 Grenadier Battlement",
+        "code": "DRDLR",
+        "category": "Emplacements"
+      },
+      {
+        "name": "FX-12 Shield Generator Relay",
+        "code": "DDLRLR",
+        "category": "Emplacements"
+      }
+    ],
+    "Mines": [
+      {
+        "name": "MD-6 Anti-Personnel Minefield",
+        "code": "DLUR",
+        "category": "Mines"
+      },
+      {
+        "name": "MD-I4 Incendiary Mines",
+        "code": "DLLD",
+        "category": "Mines"
+      },
+      {
+        "name": "MD-17 Anti-Tank Mines",
+        "code": "DLUU",
+        "category": "Mines"
+      },
+      {
+        "name": "MD-8 Gas Mines",
+        "code": "DLLR",
+        "category": "Mines"
+      }
+    ],
+    "Vehicles": [
+      {
+        "name": "EXO-45 Patriot Exosuit",
+        "code": "LDRULDD",
+        "category": "Vehicles"
+      },
+      {
+        "name": "EXO-49 Emancipator Exosuit",
+        "code": "LDRULDU",
+        "category": "Vehicles"
+      },
+      {
+        "name": "EXO-51 Lumberer Exosuit",
+        "code": "LDRURLU",
+        "category": "Vehicles"
+      },
+      {
+        "name": "EXO-55 Breakthrough Exosuit",
+        "code": "LDRLRDU",
+        "category": "Vehicles"
+      },
+      {
+        "name": "M-102 Fast Recon Vehicle",
+        "code": "LDRDRDU",
+        "category": "Vehicles"
+      },
+      {
+        "name": "M-103 Supply FRV",
+        "code": "LDLLDUR",
+        "category": "Vehicles"
+      },
+      {
+        "name": "M-104 Incinerator FRV",
+        "code": "LDRLDUU",
+        "category": "Vehicles"
+      },
+      {
+        "name": "TD-110 Maelstrom",
+        "code": "LDRDLDULR",
+        "category": "Vehicles"
+      },
+      {
+        "name": "TD-220 Bastion MK XVI",
+        "code": "LDRDLDUDU",
+        "category": "Vehicles"
+      }
+    ]
+  },
+  "items": [
+    {
+      "name": "Reinforce",
+      "code": "UDRLU",
+      "category": "Mission"
+    },
+    {
+      "name": "Resupply",
+      "code": "DDUR",
+      "category": "Mission"
+    },
+    {
+      "name": "SOS Beacon",
+      "code": "UDRU",
+      "category": "Mission"
+    },
+    {
+      "name": "Eagle Rearm",
+      "code": "UULUR",
+      "category": "Mission"
+    },
+    {
+      "name": "NUX-223 Hellbomb",
+      "code": "DULDURDU",
+      "category": "Mission"
+    },
+    {
+      "name": "Super Earth Flag",
+      "code": "DUDU",
+      "category": "Mission"
+    },
+    {
+      "name": "SEAF Artillery",
+      "code": "RUUD",
+      "category": "Mission"
+    },
+    {
+      "name": "Seismic Probe",
+      "code": "UULRDD",
+      "category": "Mission"
+    },
+    {
+      "name": "Upload Data",
+      "code": "LRUUU",
+      "category": "Mission"
+    },
+    {
+      "name": "Prospecting Drill",
+      "code": "DDLRDD",
+      "category": "Mission"
+    },
+    {
+      "name": "Hive Breaker Drill",
+      "code": "LUDRDD",
+      "category": "Mission"
+    },
+    {
+      "name": "Tectonic Drill",
+      "code": "UDUDUD",
+      "category": "Mission"
+    },
+    {
+      "name": "Dark Fluid Vessel",
+      "code": "ULRDUU",
+      "category": "Mission"
+    },
+    {
+      "name": "Cargo Container",
+      "code": "UUDDRD",
+      "category": "Mission"
+    },
+    {
+      "name": "Portable Comms Relay",
+      "code": "UUDDLLD",
+      "category": "Mission"
+    },
+    {
+      "name": "Aquifer Drill",
+      "code": "LLLUDRDD",
+      "category": "Mission"
+    },
+    {
+      "name": "Activate E-711 Extraction Drill",
+      "code": "DDLLDD",
+      "category": "Mission"
+    },
+    {
+      "name": "Tactical Video Camera",
+      "code": "RDDULLU",
+      "category": "Mission"
+    },
+    {
+      "name": "Orbital Precision Strike",
+      "code": "RRU",
+      "category": "Orbital"
+    },
+    {
+      "name": "Orbital Airburst Strike",
+      "code": "RRR",
+      "category": "Orbital"
+    },
+    {
+      "name": "Orbital Gatling Barrage",
+      "code": "RDLUU",
+      "category": "Orbital"
+    },
+    {
+      "name": "Orbital Gas Strike",
+      "code": "RRDR",
+      "category": "Orbital"
+    },
+    {
+      "name": "Orbital EMS Strike",
+      "code": "RRLD",
+      "category": "Orbital"
+    },
+    {
+      "name": "Orbital Smoke Strike",
+      "code": "RRDU",
+      "category": "Orbital"
+    },
+    {
+      "name": "Orbital 120mm HE Barrage",
+      "code": "RRDLRD",
+      "category": "Orbital"
+    },
+    {
+      "name": "Orbital Napalm Barrage",
+      "code": "RRDLRU",
+      "category": "Orbital"
+    },
+    {
+      "name": "Orbital Walking Barrage",
+      "code": "RDRDRD",
+      "category": "Orbital"
+    },
+    {
+      "name": "Orbital 380mm HE Barrage",
+      "code": "RDUULDD",
+      "category": "Orbital"
+    },
+    {
+      "name": "Orbital Laser",
+      "code": "RDURD",
+      "category": "Orbital"
+    },
+    {
+      "name": "Orbital Railcannon Strike",
+      "code": "RUDDR",
+      "category": "Orbital"
+    },
+    {
+      "name": "Eagle Strafing Run",
+      "code": "URR",
+      "category": "Eagle"
+    },
+    {
+      "name": "Eagle Airstrike",
+      "code": "URDR",
+      "category": "Eagle"
+    },
+    {
+      "name": "Eagle Cluster Bomb",
+      "code": "URDDR",
+      "category": "Eagle"
+    },
+    {
+      "name": "Eagle Napalm Airstrike",
+      "code": "URDU",
+      "category": "Eagle"
+    },
+    {
+      "name": "Eagle Smoke Strike",
+      "code": "URUD",
+      "category": "Eagle"
+    },
+    {
+      "name": "Eagle 110mm Rocket Pods",
+      "code": "URUL",
+      "category": "Eagle"
+    },
+    {
+      "name": "Eagle 500kg Bomb",
+      "code": "URDDD",
+      "category": "Eagle"
+    },
+    {
+      "name": "Eagle Gas Airstrike",
+      "code": "URLR",
+      "category": "Eagle"
+    },
+    {
+      "name": "MG-43 Machine Gun",
+      "code": "DLDUR",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "M-105 Stalwart",
+      "code": "DLDUUL",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "MG-206 Heavy Machine Gun",
+      "code": "DLUDD",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "M-1000 Maxigun",
+      "code": "DLRDUU",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "MGX-42 Bullet Storm",
+      "code": "DLDRUL",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "APW-1 Anti-Materiel Rifle",
+      "code": "DLRUD",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "AMW-20 APEX",
+      "code": "DLLUDL",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "LAS-44 Nova",
+      "code": "DLRDD",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "LAS-98 Laser Cannon",
+      "code": "DLDUL",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "LAS-99 Quasar Cannon",
+      "code": "DDULR",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "RS-422 Railgun",
+      "code": "DRDULR",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "ARC-3 Arc Thrower",
+      "code": "DRDULL",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "FLAM-40 Flamethrower",
+      "code": "DLUDU",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "B/FLAM-80 Cremator",
+      "code": "DDRDUU",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "TX-41 Sterilizer",
+      "code": "DLUDL",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "GL-21 Grenade Launcher",
+      "code": "DLULD",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "GL-28 Belt-Fed Grenade Launcher",
+      "code": "DLULUU",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "GL-52 De-Escalator",
+      "code": "DRULR",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "AC-8 Autocannon",
+      "code": "DLDUUR",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "GR-8 Recoilless Rifle",
+      "code": "DLRRL",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "EAT-17 Expendable Anti-Tank",
+      "code": "DDLUR",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "EAT-411 Leveller",
+      "code": "DDLUD",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "EAT-700 Expendable Napalm",
+      "code": "DDLUL",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "MLS-4X Commando",
+      "code": "DLUDR",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "RL-77 Airburst Rocket Launcher",
+      "code": "DUULR",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "FAF-14 Spear",
+      "code": "DDUDD",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "S-11 Speargun",
+      "code": "DRDLUR",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "StA-X3 W.A.S.P. Launcher",
+      "code": "DDUDR",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "PLAS-45 Epoch",
+      "code": "DLULR",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "40-K Meltagun",
+      "code": "DLULLD",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "MS-11 Solo Silo",
+      "code": "DURDD",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "B/MD C4 Pack",
+      "code": "DRUURU",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "CQC-1 One True Flag",
+      "code": "DLRRU",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "CQC-9 Defoliation Tool",
+      "code": "DLRRD",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "CQC-20 Breaching Hammer",
+      "code": "DLRLU",
+      "category": "Support Weapons"
+    },
+    {
+      "name": "B-1 Supply Pack",
+      "code": "DLDUUD",
+      "category": "Backpacks"
+    },
+    {
+      "name": "LIFT-850 Jump Pack",
+      "code": "DUUDU",
+      "category": "Backpacks"
+    },
+    {
+      "name": "LIFT-860 Hover Pack",
+      "code": "DUUDLR",
+      "category": "Backpacks"
+    },
+    {
+      "name": "LIFT-182 Warp Pack",
+      "code": "DLRDLR",
+      "category": "Backpacks"
+    },
+    {
+      "name": "SH-20 Ballistic Shield Backpack",
+      "code": "DLDDUL",
+      "category": "Backpacks"
+    },
+    {
+      "name": "SH-32 Shield Generator Pack",
+      "code": "DULRLR",
+      "category": "Backpacks"
+    },
+    {
+      "name": "SH-51 Directional Shield",
+      "code": "DULRUU",
+      "category": "Backpacks"
+    },
+    {
+      "name": "B-100 Portable Hellbomb",
+      "code": "DRUUU",
+      "category": "Backpacks"
+    },
+    {
+      "name": "AX/AR-23 Guard Dog",
+      "code": "DULURD",
+      "category": "Backpacks"
+    },
+    {
+      "name": "AX/LAS-5 Guard Dog Rover",
+      "code": "DULURR",
+      "category": "Backpacks"
+    },
+    {
+      "name": "AX/FLAM-75 Guard Dog Hot Dog",
+      "code": "DULULL",
+      "category": "Backpacks"
+    },
+    {
+      "name": "AX/TX-13 Guard Dog Dog Breath",
+      "code": "DULURU",
+      "category": "Backpacks"
+    },
+    {
+      "name": "AX/ARC-3 Guard Dog K-9",
+      "code": "DULURL",
+      "category": "Backpacks"
+    },
+    {
+      "name": "A/MG-43 Machine Gun Sentry",
+      "code": "DURRU",
+      "category": "Sentries"
+    },
+    {
+      "name": "A/G-16 Gatling Sentry",
+      "code": "DURL",
+      "category": "Sentries"
+    },
+    {
+      "name": "A/AC-8 Autocannon Sentry",
+      "code": "DURULU",
+      "category": "Sentries"
+    },
+    {
+      "name": "A/MLS-4X Rocket Sentry",
+      "code": "DURRL",
+      "category": "Sentries"
+    },
+    {
+      "name": "A/M-12 Mortar Sentry",
+      "code": "DURRD",
+      "category": "Sentries"
+    },
+    {
+      "name": "A/M-23 EMS Mortar Sentry",
+      "code": "DURDR",
+      "category": "Sentries"
+    },
+    {
+      "name": "A/GM-17 Gas Mortar Sentry",
+      "code": "DURDL",
+      "category": "Sentries"
+    },
+    {
+      "name": "A/FLAM-40 Flame Sentry",
+      "code": "DURDUU",
+      "category": "Sentries"
+    },
+    {
+      "name": "A/LAS-98 Laser Sentry",
+      "code": "DURDUR",
+      "category": "Sentries"
+    },
+    {
+      "name": "A/ARC-3 Tesla Tower",
+      "code": "DURULR",
+      "category": "Sentries"
+    },
+    {
+      "name": "E/MG-101 HMG Emplacement",
+      "code": "DULRRL",
+      "category": "Emplacements"
+    },
+    {
+      "name": "E/AT-12 Anti-Tank Emplacement",
+      "code": "DULRRR",
+      "category": "Emplacements"
+    },
+    {
+      "name": "E/GL-21 Grenadier Battlement",
+      "code": "DRDLR",
+      "category": "Emplacements"
+    },
+    {
+      "name": "FX-12 Shield Generator Relay",
+      "code": "DDLRLR",
+      "category": "Emplacements"
+    },
+    {
+      "name": "MD-6 Anti-Personnel Minefield",
+      "code": "DLUR",
+      "category": "Mines"
+    },
+    {
+      "name": "MD-I4 Incendiary Mines",
+      "code": "DLLD",
+      "category": "Mines"
+    },
+    {
+      "name": "MD-17 Anti-Tank Mines",
+      "code": "DLUU",
+      "category": "Mines"
+    },
+    {
+      "name": "MD-8 Gas Mines",
+      "code": "DLLR",
+      "category": "Mines"
+    },
+    {
+      "name": "EXO-45 Patriot Exosuit",
+      "code": "LDRULDD",
+      "category": "Vehicles"
+    },
+    {
+      "name": "EXO-49 Emancipator Exosuit",
+      "code": "LDRULDU",
+      "category": "Vehicles"
+    },
+    {
+      "name": "EXO-51 Lumberer Exosuit",
+      "code": "LDRURLU",
+      "category": "Vehicles"
+    },
+    {
+      "name": "EXO-55 Breakthrough Exosuit",
+      "code": "LDRLRDU",
+      "category": "Vehicles"
+    },
+    {
+      "name": "M-102 Fast Recon Vehicle",
+      "code": "LDRDRDU",
+      "category": "Vehicles"
+    },
+    {
+      "name": "M-103 Supply FRV",
+      "code": "LDLLDUR",
+      "category": "Vehicles"
+    },
+    {
+      "name": "M-104 Incinerator FRV",
+      "code": "LDRLDUU",
+      "category": "Vehicles"
+    },
+    {
+      "name": "TD-110 Maelstrom",
+      "code": "LDRDLDULR",
+      "category": "Vehicles"
+    },
+    {
+      "name": "TD-220 Bastion MK XVI",
+      "code": "LDRDLDUDU",
+      "category": "Vehicles"
+    }
+  ]
+}
