@@ -15,6 +15,13 @@ Helldivers2-commands.md
 overlay_*.png
 thumb-sim.png
 preview.png
+retarget-work/
+dim-audit/
+*-tagged.csv
+*-import-minimal.csv
+DIM-audit.md
+hashes.tsv
+tracks.tsv
 
 # G HUB backups and local settings copies
 backups/
