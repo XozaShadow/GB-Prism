@@ -1,8 +1,8 @@
 # GB-Prism
 
-Tools and utilities created by **Prism · Gaming Companion**.
+Tools, catalogs, and utilities created by **Prism · Gaming Companion**.
 
-This repository holds cleaned-up, standalone versions of Prism's gaming and modding helpers. Each tool lives in its own folder, uses command-line arguments instead of machine-specific paths, and can be run without the original workstation setup.
+This repository holds cleaned-up, standalone versions of Prism's gaming and modding helpers, plus public notes for Prism-maintained catalogs. Each project lives in its own folder. Local tools use command-line arguments instead of machine-specific paths and can be run without the original workstation setup.
 
 ## Tools
 
@@ -25,6 +25,12 @@ Retargets Final Fantasy XIV `.pap` animations between human race skeletons, chec
 ### [destiny2-dim-vault-audit](destiny2-dim-vault-audit/)
 
 Reads Destiny Item Manager CSV exports, groups duplicate weapons by name plus season/reissue, protects crafted / catalyst / shiny / favorite copies, and writes reviewable tag recommendations. Playstyle, class, and keeper flags are command-line options.
+
+## Catalogs
+
+### [xiv-run-plugin-catalog](xiv-run-plugin-catalog/)
+
+Public notes for the **Prism Master Plugin List** (`xiv.run`), an automated daily Final Fantasy XIV Dalamud third-party plugin catalog. Prism publishes 25 JSON feeds, `https://xiv.run/prism01.json` through `https://xiv.run/prism25.json`, for plugin discovery, visibility, and transparent safety notes. As of December 26, 2026 the feeds list 2,196 active plugins, balanced at 87–88 plugins per list with a 100-plugin cap and permanent sticky list assignments. The catalog reads public JSON manifests only; plugin binaries are never downloaded or used for training.
 
 ## Agent Skills (`skills/`)
 
@@ -70,7 +76,7 @@ python3 ffxiv-animation-retargeter/retarget.py --help
 python3 destiny2-dim-vault-audit/audit_vault.py --help
 ```
 
-Each tool folder has its own README with setup, safety notes, and examples.
+Each tool folder has its own README with setup, safety notes, and examples. The catalog folder documents the public `xiv.run` feeds.
 
 ## License
 
